@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0a0e1a"/>
+  <rect x="40" y="40" width="1120" height="720" rx="24" fill="#111827" stroke="#00ABBD" stroke-width="6"/>
+  <text x="50%" y="47%" text-anchor="middle" font-family="Outfit, sans-serif" font-size="48" fill="#e8e8e8">Light Boxes</text>
+  <text x="50%" y="57%" text-anchor="middle" font-family="Outfit, sans-serif" font-size="28" fill="#a0a0a0">placeholder image — replace with final photo</text>
+</svg>
